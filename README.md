@@ -41,7 +41,7 @@ See [hardware/](hardware/) for the board list and design links, and [firmware/](
 - Demo video: https://www.youtube.com/watch?v=RMU48gLjnmo
 - English project page (Hackster.io): https://www.hackster.io/yakatano/isolation-sphere-a-contact-juggling-ball-with-800-pixels-825342
 - Project overview (note, English): https://note.com/taj_mahal/n/n34240e8664a7?hl=en
-- OSHWLab (EasyEDA Spark 2026 entry): https://oshwlab.com/tajmahal.jp/project_bwvlnapb
+- OSHWLab (EasyEDA Spark 2026 entry): https://oshwlab.com/tajmahal.jp/project_izcfweqx
 - Exhibited at Maker Faire Tokyo 2026; submitted to the Inno-vation Generation Award 2026
 
 ## License
